@@ -1,0 +1,29 @@
+export const defaultLang = 'en';
+
+export const translations = {
+  en: {
+    'nav.home': 'Home',
+    'nav.about': 'About',
+    'nav.archive': 'Archive',
+    'nav.tags': 'Tags',
+    'home.title': 'Simplicity is Depth, Not Lack',
+    'home.subtitle': 'Zahit: A minimal Astro theme free from distractions, closing the gap between writer and reader.',
+    'archive.title': 'All Posts',
+    'archive.description': 'Thoughts and notes from past to present.',
+    'post.publishedOn': 'Published on:',
+    'post.updatedOn': 'Updated on:',
+    'profile.role': 'Minimalist Developer & Writer',
+    'profile.bio': 'A design enthusiast who loves to step away from digital clutter and focus solely on ideas.',
+    'nav.get-started': 'Get Started',
+    'toc.title': 'Contents',
+    'tags.title': 'Tags',
+    'tags.description': 'Explore thoughts and posts by topics.',
+    'tags.postsCount': 'posts',
+  },
+} as const;
+
+export const ui = translations;
+
+export const languages = {
+  en: 'English',
+};

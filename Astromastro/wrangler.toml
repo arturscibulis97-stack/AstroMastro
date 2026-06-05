@@ -1,0 +1,19 @@
+name = "astromastro"
+type = "javascript"
+account_id = ""
+workers_dev = true
+route = ""
+zone_id = ""
+
+[build]
+command = "npm run build"
+cwd = "./"
+watch_paths = ["src/**/*.{ts,tsx,astro,md,mdx}"]
+
+[build.upload]
+format = "service-worker"
+
+[env.production]
+name = "b4bemi page"
+route = "b4bemi.org/*"
+zone_id = ""
